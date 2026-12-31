@@ -1,8 +1,12 @@
 # Interstate ’76 • Alpha to Gold symbol map
 
-In December 2026 it was discovered that Interstate '76 had an alpha release that contained debugging information.  The information includes the names that the original developers used for the functions and variables etc. in the game's source code.  [alpha_gold_symbols.csv](alpha_gold_symbols.csv) maps 1,645 functions and 889 variables from the February 10, 1997 Alpha builds to Interstate ’76 Gold Edition v1.2 for Windows. This research was conducted as part of the Interstate SeventyFix project and is intended for use by developers studying the original game. It is being made available for the benefit of the wider Interstate '76 community.
+In December 2026 it was discovered that Interstate '76 had an alpha release that contained debugging information.  The information includes the names that the original developers used for the functions and variables etc. in the game's source code.  
+
+[alpha_gold_symbols.csv](alpha_gold_symbols.csv) maps ~1,600 functions and ~800 variables from the February 10, 1997 Alpha builds to Interstate ’76 Gold Edition v1.2. This research was conducted as part of the Interstate SeventyFix project and is intended for use by developers studying the original game. It is being made available for the benefit of the wider Interstate '76 community.
 
 ## How to use it
+
+The data is provided in a *.CSV file. CSV stands for comma separated values.
 
 If you are looking at a disassembly of Interstate '76 Gold and wondering what the different subroutines do and what the variables represent, search the Gold address in the CSV. For example, Gold virtual address `00493550` corresponds to `Terrain_FindFloor` in the Alpha build.
 
